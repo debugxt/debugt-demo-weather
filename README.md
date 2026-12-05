@@ -16,10 +16,10 @@ Open-Meteo needs no key.
 ## Try it
 
 You need VS Code, Node 18 or later, and the
-[Debugt extension](https://marketplace.visualstudio.com/items?itemName=debugt-labs.debugt-extension),
+[Debugt extension](https://marketplace.visualstudio.com/items?itemName=debugt-labs.debugt),
 on macOS, Linux or Windows. Missing Node? On Windows, `winget install OpenJS.NodeJS.LTS`; on
 macOS, `brew install node`; on Ubuntu, `sudo snap install node --classic`. And Debugt, from the
-command line: `code --install-extension debugt-labs.debugt-extension`.
+command line: `code --install-extension debugt-labs.debugt`.
 
 ```bash
 git clone https://github.com/debugxt/debugt-demo-weather.git
